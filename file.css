@@ -1,0 +1,480 @@
+/*one*/
+
+ header
+  {
+    z-index:100;
+    margin-top:30px;
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+    position:absolute;
+    top:0;
+    white-space:Nowrap;
+  }
+  .left
+  {
+    display:flex;
+    flex-direction:column;
+  }
+  .first,
+  .second,
+  .third
+  {
+    margin:0;
+    color:white;
+  }
+
+  .first
+  {
+    font-family:arial;
+  }
+
+  .second
+  {
+    margin:-10px;
+    font-family:"Great Vibes", cursive;
+    font-size:40px;
+  }
+
+  .third
+  {
+    color:#dc892b;
+    font-size:14px;
+    padding-left:20px;
+  }
+
+  .middle
+  {
+    display:flex;
+    flex-direction:row;
+  }
+  .b1
+  {
+    font-family: "Roboto", sans-serif;
+    color:white;
+    background-color:transparent;
+    border:none;
+  }
+  .right
+  {
+    display:flex;
+    align-items:center;
+  }
+  .right-button
+  {
+    color:black;
+    background-color:#f8b65f;
+    padding:10px 20px;
+    border-radius:10px;
+    margin: 0 ;
+    border:none;
+  }
+
+  .img-div
+  {
+    margin-bottom:-14px;
+    position:relative;
+  }
+  
+  .img-div-text p
+  {
+    margin:0;
+  }
+
+  .img-div-text
+  {
+    position:absolute;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    top:28%;
+    left:2%;
+  }
+
+  .img-div-text_first
+  {
+    color:white;
+    font-size:22px;
+  }
+  
+  .img-div-text-second
+  {
+    color:#dc892b;
+    font-size:50px;
+  }
+
+  .img-div-text-third
+  {
+    color:white;
+    font-size:28px;
+    font-family:"Great Vibes", cursive;
+  }
+  .img-div-text-fourth
+  {
+    color:white;
+    font-size:40px;
+    font-family:"Great Vibes", cursive;
+    padding-bottom:20px;
+  }
+
+  .img-div-text-fifth
+  {
+    color:white;
+    font-family:Arial;
+  }
+
+  .img-div-text-sixth
+  {
+    font-family:Arial;
+    color:#dc892b;
+    font-size:17px;
+    padding-top:10px;
+  }
+
+  .right-side-quot p
+  {
+    font-family: 'Dancing Script', cursive;
+    margin:2.5px;
+  }
+
+  .right-side-quot
+  {
+    background-color:rgb(239, 239, 239);
+    position:absolute;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    top:54%;
+    right:4%;
+    padding:10px 2px;
+    transform: rotate(4deg);
+  }
+
+/*two*/
+  .flex
+  {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  body
+  {
+    margin:0;
+    display:flex;
+    justify-content:center;
+  }
+  .one
+  {
+    display:flex;
+    justify-content:center;
+  }
+  .two
+  {
+    top:20%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    position:absolute;
+    font-family:"Great Vibes", cursive;
+    font-size:45px;
+    color:rgb(136, 93, 12);
+  }
+ .three{
+    position:absolute;
+    top:45%;
+    left:50%;
+    transform:translateX(-50%);
+
+    width:90%;
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+}
+  .name{
+    font-family:'Cinzel', serif;
+    font-size:16px;
+    font-weight:bold;
+    color:rgb(163, 126, 46);
+    margin-bottom:10px;
+}
+.quotation,.q-1{
+    font-family:Georgia, serif;
+    font-size:12px;
+    color:white;
+    line-height:1.5;
+}
+  .photo-2
+  {
+    width:100%;
+    display:block;
+  }
+  .inside
+  {
+    margin-top:0px;
+    /*position:fixed; */
+    width:100%;
+    position:relative;
+  }
+  .image-1{
+    width:50px;
+    height:50px;
+}
+  .photo{
+    margin-bottom:10px;
+}
+.five{
+    width:140px;
+    text-align:center;
+}
+
+/*three*/
+
+body
+    {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+    }
+    .third-image
+    {
+      width:100%;
+    }
+    .third-image-div p
+    {
+      margin:0;
+    }
+    .third-image-div
+    {
+      width:100%;
+      position:relative;
+    }
+    .third-image-div-top
+    {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      position:absolute;
+      top:2%;
+      left:20%;
+    }
+    .third-image-div-top-line1
+    {
+      font-family:'Dancing Script', cursive;
+      font-size:34px;
+    }
+    .third-image-div-top-line2
+    {
+      font-family: 'Poppins', sans-serif;
+      font-size:16px;
+    }
+    .third-image-div-bottom1,
+    .third-image-div-bottom2,
+    .third-image-div-bottom3,
+    .third-image-div-bottom4,
+    .third-image-div-bottom5
+    {
+      position:absolute;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      font-size:12px;
+      top:73%;
+    }
+    .third-image-div-bottom1
+    {
+      left:5%;
+    }
+    .third-image-div-bottom2
+    {
+      left:24%;
+    }
+    .third-image-div-bottom3
+    {
+      left:44%;
+    }
+    .third-image-div-bottom4
+    {
+      left:62%;
+    }
+    .third-image-div-bottom5
+    {
+      left:81%;
+    }
+    .third-image-div-bottom1-line1
+    {
+      padding-bottom:3px;
+      font-size:14px;
+      font-family:'Roboto', sans-serif;
+      font-weight:500;
+    }
+    .third-image-div-bottom1-line2,
+    .third-image-div-bottom1-line3,
+    .third-image-div-bottom1-line4,
+    .third-image-div-bottom1-line1
+    {
+      font-family:'Roboto', sans-serif;
+    }
+
+/*Fourth*/
+.fourth-image-div
+    {
+      position:relative;
+      display:flex;
+      flex-direction:column;
+      justify-content:top;
+      align-items:center;
+    }
+
+    .fourth-image
+    {
+    width:100%;
+    display:block;
+    }
+
+    .fourth-image-div-text
+    {
+      
+      position:absolute;
+    }
+
+    .fourth-image-div-text p
+    {
+      margin:0;color:white;
+    }
+    .fourth-image-div-text-line1
+    {
+      font-family:"Dancing Script", cursive;
+      font-size:32px;
+    }
+    .fourth-image-div-text-line2
+    {
+      font-family: 'Poppins', sans-serif;
+      font-size:16px;
+    }
+
+
+/*fifth*/
+
+  .a-1
+  {
+    width:100%;
+    position:relative;
+  }
+  .a-2
+  {
+    width:100%;
+    display:block;
+  }
+  .a-3
+  {
+    display:flex;
+    flex-direction:column;
+  }
+  .a-4
+  {
+    font-family:"Parisienne", cursive;
+    font-size:40px;
+    top:10%;
+    left:10%;
+    position:absolute;
+    color:rgb(8, 83, 182);
+  }
+  .a-5
+  {
+    font-family:Arial;
+    font-size:15px;
+    top:22%;
+    left:2%;
+    position:absolute;
+    line-height: 30px;
+  }
+  .a-6
+  {
+    top:60%;
+    left:10%;
+    color:rgb(8, 83, 182);
+    position:absolute;
+    font-family:"Parisienne", cursive;
+    font-size:35px;
+  }
+  .a-7
+  {
+    top:70%;
+    left:16%;
+    color:rgb(8, 83, 182);
+    position:absolute;
+    font-family:"Parisienne", cursive;
+    font-size:35px;
+  }
+  .flex-five
+  {
+    display:flex;
+    justify-content:center;
+
+  }
+  .a-8
+  {
+    top:10%;
+    left:44%;
+    position:absolute;
+    z-index:200%;
+  }
+  .a-9
+  {
+    object-fit:contain;
+    width: 45%;
+    z-index:200%;
+    border-top-right-radius:80%;
+    border-top-left-radius:80%;
+    border-bottom-left-radius:100%;
+    border-bottom-right-radius:100%;
+  }
+  .a-10
+  {
+    margin-top:15px;
+    font-family:Arial;
+    color:white;
+  }
+  .a-12
+  {
+    font-family:"Parisienne", cursive;
+    font-size:22px;
+    color:rgb(136, 93, 12);
+    font-weight:bold;
+    text-align:center;
+  }
+  .a-11
+  {
+    position:absolute;
+    display:flex;
+    justify-content:center;
+    flex-direction:column;
+    top:20%;
+    left:72%;
+    transform:rotate(6deg);
+    background-color:rgb(36, 56, 145);
+  }
+  .a-10,.a-12
+  {
+    padding-top:6px;
+    padding-bottom:6px;
+    margin:0px;
+  }
+ footer{
+    width:100%;
+    background-color:#0B1625;
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    padding:10px 0;
+    margin-top:-15px;   /* optional */
+}
+
+.footer-text{
+    font-family:"Parisienne", cursive;
+    font-size:35px;
+    color:#C89B3C;
+}
